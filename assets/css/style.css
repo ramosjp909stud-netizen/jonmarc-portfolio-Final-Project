@@ -1,0 +1,116 @@
+/* ==========================================================
+   BLUE MODERN PORTFOLIO THEME — JON MARC RAMOS
+   ========================================================== */
+
+:root {
+  --blue-main: #0d6efd;
+  --blue-light: #4ea0ff;
+  --blue-soft: #e6f1ff;
+  --text-dark: #1b1f24;
+  --text-muted: #6c757d;
+  --radius: 14px;
+  --transition: 0.3s ease;
+}
+
+/* Body */
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: var(--text-dark);
+  background: #f7f9fc;
+  padding-top: 70px;
+}
+
+/* Navbar */
+.custom-nav {
+  background: #fff;
+}
+
+.navbar-brand {
+  color: var(--blue-main) !important;
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  color: var(--text-dark) !important;
+  margin-left: 20px;
+}
+
+.nav-link:hover {
+  color: var(--blue-main) !important;
+}
+
+/* HERO */
+.hero {
+  height: 85vh;
+  background: linear-gradient(120deg, var(--blue-main), var(--blue-light));
+  color: white;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.highlight {
+  color: var(--blue-soft);
+}
+
+.hero .btn-primary {
+  background: #fff;
+  color: var(--blue-main);
+  border: none;
+  padding: 12px 30px;
+  border-radius: var(--radius);
+}
+
+/* ABOUT */
+#about img {
+  border-radius: var(--radius);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Skills */
+.skill-box {
+  padding: 20px;
+  background: #ffffff;
+  border-radius: var(--radius);
+  margin-bottom: 20px;
+}
+
+.skill-box h4 {
+  color: var(--blue-main);
+  margin-bottom: 8px;
+}
+
+/* Projects */
+.project-card {
+  background: #ffffff;
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.project-card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Contact */
+#contact button {
+  background: var(--blue-main);
+  border: none;
+}
+
+/* Footer */
+footer {
+  background: #0a0d12;
+  color: var(--blue-soft);
+}
